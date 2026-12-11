@@ -1,0 +1,2 @@
+obj-m += vtfs.o
+vtfs-y := main.o http.o
